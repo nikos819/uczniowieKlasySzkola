@@ -1,0 +1,11 @@
+W pliku znajduja sie dane uczniów (imie nazwisko klasa nr)
+Napisz 3 klasy:
+1 klasa Uczen z metodami:
+wypisz, wczytaj, zapisz.
+przechowuje dane pojedynczego ucznia
+2 klasa Grupa który zawiera wektor dynamiczny pojedyńczej grupy np. 4bLO z metodami: wypisz, wczytaj, zapisz 
+klasa 2 wykorzystuje klase 1
+3 klasa Szkola zawiera wektor dnamiczny klas
+- Wczytaj dane uczniów
+- Posegreguj w odpowiednich klasach
+- Klasy posortuj według numeru a uczniów według nazwisk i wypisz wszystkie dane
